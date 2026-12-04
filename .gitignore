@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python environments
+env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ChromaDB
+data/chroma_db/
+
+# Model and package caches
+hf_cache/
+pip_cache/
+conda_pkgs/
+temp/
+
+# IDE files
+.vscode/
+.idea/

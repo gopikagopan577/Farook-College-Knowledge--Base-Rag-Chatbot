@@ -1,0 +1,32 @@
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-huggingface
+langchain-chroma
+
+# Embeddings
+sentence-transformers
+
+# Vector Database
+chromadb
+
+# Document Loaders
+pypdf
+docx2txt
+pandas
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Environment Variables
+python-dotenv
